@@ -56,11 +56,11 @@ export function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
-              className="text-xl md:text-2xl text-[var(--text-secondary)] font-light"
+              className="text-xl md:text-2xl text-[var(--text-secondary)] font-light flex flex-wrap items-baseline gap-x-1.5"
             >
               <span className="text-[var(--text-primary)] font-medium">
                 {personalInfo.title}
-              </span>{" "}
+              </span>
               <TextReveal
                 text="crafting pixel-perfect, scalable web experiences"
                 delay={0.5}

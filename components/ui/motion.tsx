@@ -235,9 +235,13 @@ export function TextReveal({ text, className = "", delay = 0 }: TextRevealProps)
   const words = text.split(" ");
 
   return (
-    <span ref={ref} className={className}>
+    <span ref={ref} className={`inline ${className}`}>
       {words.map((word, i) => (
-        <span key={i} className="inline-block overflow-hidden">
+        <span
+          key={i}
+          className="inline-block overflow-hidden align-bottom leading-none"
+          style={{ verticalAlign: "-0.06em" }}
+        >
           <motion.span
             className="inline-block"
             initial={{ y: "100%" }}
