@@ -6,7 +6,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Ali Raza | Full Stack Developer",
   description:
-    "Full Stack Developer with 3+ years of experience building responsive and scalable web applications using React.js, Next.js, TypeScript, Node.js, and MERN stack. Lahore, Pakistan.",
+    "Full Stack Developer with 5+ years of experience building responsive and scalable web applications using React.js, Next.js, TypeScript, Node.js, and MERN stack. Lahore, Pakistan.",
   keywords: [
     "Full Stack Developer",
     "React",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Ali Raza | Full Stack Developer",
     description:
-      "Full Stack Developer with 3+ years of experience.",
+      "Full Stack Developer with 5+ years of experience.",
   },
   robots: {
     index: true,

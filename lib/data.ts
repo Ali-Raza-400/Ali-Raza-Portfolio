@@ -9,7 +9,7 @@ export const personalInfo = {
   github: "https://github.com/ali-raza",
   location: "Lahore, Pakistan",
   education: "BSc Computer Science - Lahore Garrison University (2018 - 2022)",
-  yearsExperience: 3,
+  yearsExperience: 5,
   projectsCount: 6,
 };
 
